@@ -19,9 +19,12 @@ class Pet:
     def buy(self, item):
         self.inventory.append(item)
         print(self.inventory)
+    def eat(self):
+        self.hunger -= 5
+
 
 name = input("Choose the name of your pet: ")
-pet = Pet(name, 100, 100, 100, 100)
+pet = Pet(name, 100, 100, 5, 100)
 
 while pet.hp > 0:
     pet.show_stats()
